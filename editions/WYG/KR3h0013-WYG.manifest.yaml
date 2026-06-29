@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR3h0013/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3h0013/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 思陵翰墨志
+  date: '2015-08-24 23:13:57.200136'
+  source:
+    repository: kanripo
+    path: KR3h0013
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3h0013_000-WYG.yaml, hash: 'sha256:abd4991c61e4f1e7e009d046f78d6f7917c4658654a329a05ece095a71ff678a'}
+  - {seq: 1, filename: KR3h0013_001-WYG.yaml, hash: 'sha256:966ff1cb8626d6c53a8402eae4a9b71297833b364505ab87a667d4854c5db307'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3h0013_000-WYG.markers.yaml, hash: 'sha256:8b8b6119e27a637d3b850e8e22996764610a1a94cac0dff82e0890f130648ff2'}
+  - {seq: 1, role: markers, filename: assets/KR3h0013_001-WYG.markers.yaml, hash: 'sha256:2a7ecc94ce7853a18a7e03f479de8f98dc2385e1cadf70dfa1b6ea62f1a9a445'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3h0013_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 479
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3h0013_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 2727
+  label: 思陵翰墨志
+  type: section
+  level: 1
+hash: sha256:7ffb4772df338dc538d362a5e843cce871cb1bda2edc7fa3bf627c550eff83b9

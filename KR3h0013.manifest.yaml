@@ -23,7 +23,7 @@ assets:
   - {seq: 0, filename: KR3h0013_000.yaml, hash: 'sha256:a8b9db980b10f1b7bf9ef3806f465c8f69434d11361903028fda52714a36647e'}
   - {seq: 1, filename: KR3h0013_001.yaml, hash: 'sha256:7f446e366cbbd60a2c5223cd065824b1c436c19e3a3a67213e79efb9e73bd8b9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3h0013_000.markers.yaml, hash: 'sha256:c962c81b16e151d7eece945833261de4ae4e8139958ef12e11114a7fc9be51a3'}
+  - {seq: 0, role: markers, filename: assets/KR3h0013_000.markers.yaml, hash: 'sha256:2cf83974bb04ecc4ddbed1f5f39a0be976a2780736b76a7199ed7d432e24b425'}
   - {seq: 1, role: markers, filename: assets/KR3h0013_001.markers.yaml, hash: 'sha256:5553c068aff58ee5700a9c2da45fa84f7363828ff996655d3021b3149a153e42'}
 table_of_contents:
 - ref:
@@ -46,7 +46,7 @@ table_of_contents:
   label: 思陵翰墨志
   type: section
   level: 1
-hash: sha256:30d201f07ace29e66cb6861f55576cad269dde8fa482038231def1e616f8e995
+hash: sha256:3019269d28827ffe09a40f20b3cf1edcb38534435fa0adf8caf560d3be00ef98
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
